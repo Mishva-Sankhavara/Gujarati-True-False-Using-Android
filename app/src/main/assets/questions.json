@@ -1,0 +1,165 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "categoryKey": "world",
+      "name": "આપણી દુનિયા",
+      "questions": [
+        { "question": "પૃથ્વી સૂર્યની આસપાસ ફરતી છે.", "answer": true },
+        { "question": "પૃથ્વી સપાટ છે.", "answer": false },
+        { "question": "પૃથ્વી પર સાત ખંડ છે.", "answer": true },
+        { "question": "ભારત યુરોપ ખંડમાં આવેલો છે.", "answer": false },
+        { "question": "પૃથ્વી પર પાણીનો ભાગ વધુ છે.", "answer": true },
+        { "question": "ચંદ્ર પોતાનું પ્રકાશ આપે છે.", "answer": false },
+        { "question": "પૃથ્વી એક ગ્રહ છે.", "answer": true },
+        { "question": "સૂર્ય પૃથ્વીનો ઉપગ્રહ છે.", "answer": false },
+        { "question": "હિમાલય એશિયામાં છે.", "answer": true },
+        { "question": "પૃથ્વી પર એક જ મહાસાગર છે.", "answer": false }
+      ]
+    },
+
+    {
+      "id": 2,
+      "categoryKey": "animals",
+      "name": "પ્રાણીઓ",
+      "questions": [
+        { "question": "કૂતરો સ્તનધારી છે.", "answer": true },
+        { "question": "માછલી જમીન પર રહે છે.", "answer": false },
+        { "question": "હાથી સૌથી મોટું જમીન પ્રાણી છે.", "answer": true },
+        { "question": "સાપ પાસે પગ હોય છે.", "answer": false },
+        { "question": "પક્ષીઓ ઈંડા મૂકે છે.", "answer": true },
+        { "question": "બિલાડી શાકાહારી છે.", "answer": false },
+        { "question": "વાઘ માંસાહારી છે.", "answer": true },
+        { "question": "ડોલ્ફિન માછલી છે.", "answer": false },
+        { "question": "મધમાખી ઉડે છે.", "answer": true },
+        { "question": "ઘોડો પાણીમાં જ રહે છે.", "answer": false }
+      ]
+    },
+
+    {
+      "id": 3,
+      "categoryKey": "history",
+      "name": "ઇતિહાસ",
+      "questions": [
+        { "question": "ભારતને 1947માં સ્વતંત્રતા મળી.", "answer": true },
+        { "question": "મહાત્મા ગાંધી પ્રથમ વડાપ્રધાન હતા.", "answer": false },
+        { "question": "અશોક મૌર્ય વંશનો રાજા હતો.", "answer": true },
+        { "question": "તાજમહેલ અશોકે બનાવ્યો.", "answer": false },
+        { "question": "મોગલ શાસન ભારતનો ભાગ હતો.", "answer": true },
+        { "question": "બ્રિટિશ શાસન નહોતું.", "answer": false },
+        { "question": "હરપ્પા પ્રાચીન સંસ્કૃતિ છે.", "answer": true },
+        { "question": "રાણી લક્ષ્મીબાઈ લડી હતી.", "answer": true },
+        { "question": "અકબર મહાન શાસક હતો.", "answer": true },
+        { "question": "ઇતિહાસ ભવિષ્યની વાત કરે છે.", "answer": false }
+      ]
+    },
+
+    {
+      "id": 4,
+      "categoryKey": "flags",
+      "name": "ધ્વજ",
+      "questions": [
+        { "question": "ભારતનો ધ્વજ તિરંગો છે.", "answer": true },
+        { "question": "ધ્વજમાં લાલ રંગ છે.", "answer": false },
+        { "question": "અશોક ચક્રમાં 24 કાંટા છે.", "answer": true },
+        { "question": "સફેદ રંગ શાંતિ દર્શાવે છે.", "answer": true },
+        { "question": "દરેક દેશનો ધ્વજ સમાન છે.", "answer": false },
+        { "question": "ધ્વજ રાષ્ટ્રની ઓળખ છે.", "answer": true },
+        { "question": "ભારતનો ધ્વજ ચોરસ છે.", "answer": false },
+        { "question": "ધ્વજ રોજ બદલાય છે.", "answer": false },
+        { "question": "અશોક ચક્ર નીલું છે.", "answer": true },
+        { "question": "ધ્વજ આદરનો વિષય છે.", "answer": true }
+      ]
+    },
+
+    {
+      "id": 5,
+      "categoryKey": "sports",
+      "name": "રમતગમત",
+      "questions": [
+        { "question": "ક્રિકેટમાં 11 ખેલાડી હોય છે.", "answer": true },
+        { "question": "ફૂટબોલ હાથથી રમાય છે.", "answer": false },
+        { "question": "હોકી રાષ્ટ્રીય રમત છે.", "answer": true },
+        { "question": "ઓલિમ્પિક દર વર્ષે થાય છે.", "answer": false },
+        { "question": "કબડ્ડી આંતરરાષ્ટ્રીય રમત છે.", "answer": true },
+        { "question": "ટેનિસમાં રેકેટ હોય છે.", "answer": true },
+        { "question": "ચેસ શારીરિક રમત છે.", "answer": false },
+        { "question": "બેડમિન્ટનમાં શટલ વપરાય છે.", "answer": true },
+        { "question": "રમત સ્વાસ્થ્ય માટે સારી છે.", "answer": true },
+        { "question": "રમત ફક્ત મજા માટે છે.", "answer": false }
+      ]
+    },
+
+    {
+      "id": 6,
+      "categoryKey": "capitals",
+      "name": "રાજધાનીઓ",
+      "questions": [
+        { "question": "દિલ્હી ભારતની રાજધાની છે.", "answer": true },
+        { "question": "ગાંધીનગર ગુજરાતની રાજધાની છે.", "answer": true },
+        { "question": "મુંબઇ રાજધાની છે.", "answer": false },
+        { "question": "ટોક્યો જાપાનની રાજધાની છે.", "answer": true },
+        { "question": "પેરિસ જર્મનીની રાજધાની છે.", "answer": false },
+        { "question": "દરેક દેશની રાજધાની હોય છે.", "answer": true },
+        { "question": "ચેન્નઈ કેરળની રાજધાની છે.", "answer": false },
+        { "question": "લંડન ઇંગ્લેન્ડની રાજધાની છે.", "answer": true },
+        { "question": "અમદાવાદ રાજધાની છે.", "answer": false },
+        { "question": "રાજધાની રાજકીય કેન્દ્ર છે.", "answer": true }
+      ]
+    },
+
+    {
+      "id": 7,
+      "categoryKey": "science",
+      "name": "વિજ્ઞાન",
+      "questions": [
+        { "question": "પાણી H2O છે.", "answer": true },
+        { "question": "સૂર્ય ગ્રહ છે.", "answer": false },
+        { "question": "હૃદય લોહી પંપ કરે છે.", "answer": true },
+        { "question": "વિજ્ઞાન પ્રયોગ આધારિત છે.", "answer": true },
+        { "question": "હવા દેખાય છે.", "answer": false },
+        { "question": "વિજ્ઞાન જીવન સરળ બનાવે છે.", "answer": true },
+        { "question": "વિજ્ઞાન ટેકનોલોજી સાથે જોડાયેલું છે.", "answer": true },
+        { "question": "વિજ્ઞાન ફક્ત પુસ્તક છે.", "answer": false },
+        { "question": "વિજ્ઞાન પ્રશ્નો પૂછે છે.", "answer": true },
+        { "question": "વિજ્ઞાન નિષ્પ્રયોજ્ય છે.", "answer": false }
+      ]
+    },
+
+    {
+      "id": 8,
+      "categoryKey": "art",
+      "name": "કલા",
+      "questions": [
+        { "question": "ચિત્રકલા કલા છે.", "answer": true },
+        { "question": "સંગીત કલા નથી.", "answer": false },
+        { "question": "નૃત્ય અભિવ્યક્તિ છે.", "answer": true },
+        { "question": "કલા સર્જનાત્મકતા દર્શાવે છે.", "answer": true },
+        { "question": "નાટક કલા છે.", "answer": true },
+        { "question": "કલા ભાવ વ્યક્ત કરે છે.", "answer": true },
+        { "question": "કલા બિનજરૂરી છે.", "answer": false },
+        { "question": "ભારતમાં વિવિધ કલાઓ છે.", "answer": true },
+        { "question": "કલા ગણિત સાથે જોડાય છે.", "answer": false },
+        { "question": "કલા માનવજીવનનો ભાગ છે.", "answer": true }
+      ]
+    },
+
+    {
+      "id": 9,
+      "categoryKey": "countries",
+      "name": "દેશો",
+      "questions": [
+        { "question": "ભારત એશિયામાં છે.", "answer": true },
+        { "question": "અમેરિકા યુરોપમાં છે.", "answer": false },
+        { "question": "જાપાન ટાપુ દેશ છે.", "answer": true },
+        { "question": "ચીન ભારતનો પાડોશી છે.", "answer": true },
+        { "question": "ફ્રાન્સ એશિયામાં છે.", "answer": false },
+        { "question": "દરેક દેશની સરકાર હોય છે.", "answer": true },
+        { "question": "નેપાળ ભારતની રાજધાની છે.", "answer": false },
+        { "question": "રશિયા સૌથી મોટો દેશ છે.", "answer": true },
+        { "question": "શ્રીલંકા ભારત નજીક છે.", "answer": true },
+        { "question": "દરેક દેશમાં એક ભાષા હોય છે.", "answer": false }
+      ]
+    }
+  ]
+}

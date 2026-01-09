@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "936126936274",
+    "project_id": "gujarati-true-false",
+    "storage_bucket": "gujarati-true-false.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:936126936274:android:4063cd0b981d2c49ada90b",
+        "android_client_info": {
+          "package_name": "com.example.gujaratiturefalse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "936126936274-j5emffadg4f2869mc8pbg651ig19ia1i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gujaratiturefalse",
+            "certificate_hash": "ef52da9222794e7d891c58acfc6c926ac3f1647a"
+          }
+        },
+        {
+          "client_id": "936126936274-k87n7466al9slp168nlargeg7nchnp0j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gujaratiturefalse",
+            "certificate_hash": "d7eb4cc5d6af97de10b100fb0a56bfd9c89849f4"
+          }
+        },
+        {
+          "client_id": "936126936274-sambv9jrqhqa52fluudbdae2vpn434t9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD72zWcVl0WSZ-Cdk2HMzYZX_L0ZHlOtQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "936126936274-sambv9jrqhqa52fluudbdae2vpn434t9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

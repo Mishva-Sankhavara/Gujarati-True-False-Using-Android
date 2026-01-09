@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================= GAME BACKGROUND ================= -->
+    <color name="bg_primary">#91C6BC</color>      <!-- Main background -->
+    <color name="bg_secondary">#4B9DA9</color>    <!-- Toolbar / header -->
+
+    <!-- ================= GAME SURFACE / CARDS ================= -->
+    <color name="game_surface">#F6F3C2</color>         <!-- Card background -->
+    <color name="game_surface_light">#FFFFFF</color>
+
+    <!-- ================= GAME ACTION COLORS ================= -->
+    <color name="game_action_primary">#E37434</color>  <!-- Play / Start / Next -->
+    <color name="game_action_secondary">#4B9DA9</color>
+
+    <!-- ================= GAME STATES ================= -->
+    <color name="game_success">#4CAF50</color>         <!-- Correct answer -->
+    <color name="game_error">#E53935</color>           <!-- Wrong answer -->
+    <color name="game_warning">#FFC107</color>         <!-- Timer / alert -->
+
+    <!-- ================= GAME TEXT ================= -->
+    <color name="game_text_primary">#263238</color>
+    <color name="game_text_secondary">#546E7A</color>
+    <color name="game_text_on_dark">#FFFFFF</color>
+
+    <!-- ================= GAME BUTTON STATES ================= -->
+    <color name="game_button_normal">#E37434</color>
+    <color name="game_button_pressed">#D8652C</color>
+    <color name="game_button_disabled">#BDBDBD</color>
+
+    <!-- ================= COMMON ================= -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_light">#F1FAF9</color>
+
+    <!-- ================= CONSOLIDATED COLORS ================= -->
+    <color name="text_primary_dark">#212121</color>
+    <color name="text_secondary_dark">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_success_dark">#2E7D32</color>
+
+    <color name="divider_line">#E6E6E6</color>
+    <color name="red_error_light">#F44336</color>
+    <color name="highlight_user">#80CBC4</color>
+</resources>
